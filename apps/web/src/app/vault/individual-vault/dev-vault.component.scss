@@ -1,0 +1,31 @@
+// Dev Vault Component Styles
+// KeeperPass UI Design Implementation
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+// Scrollbar styling
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #37373d;
+  border-radius: 4px;
+
+  &:hover {
+    background: #4a4a50;
+  }
+}
+
+// Firefox scrollbar
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #37373d transparent;
+}

@@ -1,0 +1,459 @@
+<div class="flex h-screen bg-[#1e1e1e] text-[#cccccc] overflow-hidden">
+  <!-- Left Sidebar - Navigation -->
+  <div class="hidden md:flex md:w-64 md:flex-col md:border-r md:border-[#37373d] md:bg-[#1e1e1e]">
+    <!-- Sidebar Header -->
+    <div class="px-4 py-4 border-b border-[#37373d]">
+      <div class="flex items-center gap-2 mb-1">
+        <svg
+          class="w-5 h-5 text-[#007acc]"
+          fill="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+          />
+        </svg>
+        <span class="font-bold text-white text-lg">KeeperPass</span>
+      </div>
+      <p class="text-xs text-[#999999]">v4.3.0</p>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <div class="flex-1 overflow-y-auto">
+      <!-- VAULTS & ITEMS Section -->
+      <div class="px-4 py-4">
+        <h3 class="text-xs font-semibold text-[#999999] uppercase tracking-wider mb-3">
+          Vaults & Items
+        </h3>
+        <nav class="space-y-1">
+          <button
+            class="w-full flex items-center justify-between px-3 py-2 rounded bg-[#007acc]/20 text-[#007acc] hover:bg-[#007acc]/30 transition-colors"
+          >
+            <div class="flex items-center gap-2">
+              <svg
+                class="w-4 h-4"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+                />
+              </svg>
+              <span class="text-sm font-medium">All Vaults</span>
+            </div>
+            <span class="text-xs bg-[#007acc] text-white px-2 py-0.5 rounded">
+              24
+            </span>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span class="text-sm">Recently Used</span>
+            <span class="ml-auto text-xs text-[#999999]">7</span>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 10.26 24 10.27 17.18 16.70 20.16 24.92 12 18.71 3.84 24.92 6.81 16.70 0 10.27 8.91 10.26 12 2"
+              ></polygon>
+            </svg>
+            <span class="text-sm">Favorites</span>
+            <span class="ml-auto text-xs text-[#999999]">0</span>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L7.172 19"
+              ></path>
+            </svg>
+            <span class="text-sm">Attachments</span>
+            <span class="ml-auto text-xs text-[#999999]">0</span>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            </svg>
+            <span class="text-sm">My Vault</span>
+            <span class="ml-auto text-xs text-[#999999]">10</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- ORGS & TEAMS Section -->
+      <div class="px-4 py-4 border-t border-[#37373d]">
+        <h3 class="text-xs font-semibold text-[#999999] uppercase tracking-wider mb-3">
+          Orgs & Teams
+        </h3>
+        <nav class="space-y-1">
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 21h18M3 10h18M5 6h14M9 21V10M15 21V10"></path>
+            </svg>
+            <span class="text-sm flex-1 text-left">ALTIIM</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 21h18M3 10h18M5 6h14M9 21V10M15 21V10"></path>
+            </svg>
+            <span class="text-sm flex-1 text-left">YZY DIGITAL</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </nav>
+      </div>
+
+      <!-- MORE Section -->
+      <div class="px-4 py-4 border-t border-[#37373d]">
+        <h3 class="text-xs font-semibold text-[#999999] uppercase tracking-wider mb-3">
+          More
+        </h3>
+        <nav class="space-y-1">
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span class="text-sm">Security Report</span>
+            <span class="ml-auto text-xs bg-red-500/20 text-red-400 px-2 py-0.5 rounded">
+              6
+            </span>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+            <span class="text-sm">Password Generator</span>
+          </button>
+
+          <button
+            class="w-full flex items-center gap-2 px-3 py-2 rounded hover:bg-[#333333] transition-colors text-[#cccccc]"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="1"></circle>
+              <path
+                d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m3.08 3.08l4.24 4.24M1 12h6m6 0h6m-17.78 7.78l4.24-4.24m3.08-3.08l4.24-4.24"
+              ></path>
+            </svg>
+            <span class="text-sm">Settings</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Footer Icons -->
+    <div class="px-4 py-3 border-t border-[#37373d] flex gap-2">
+      <button class="p-2 hover:bg-[#333333] rounded transition-colors">
+        <svg class="w-4 h-4 text-[#999999]" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+          />
+        </svg>
+      </button>
+      <button class="p-2 hover:bg-[#333333] rounded transition-colors">
+        <svg class="w-4 h-4 text-[#999999]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
+          ></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Middle Column - Item List -->
+  <div class="w-full md:w-96 md:flex-shrink-0 flex flex-col border-r border-[#37373d] bg-[#252526] overflow-hidden">
+    <!-- Header -->
+    <div class="px-4 py-3 border-b border-[#37373d] flex-shrink-0">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-white font-medium">All Vaults</h2>
+        <div class="flex gap-2">
+          <button class="p-1.5 hover:bg-[#333333] rounded transition-colors">
+            <svg class="w-4 h-4 text-[#999999]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6z"
+              ></path>
+            </svg>
+          </button>
+          <button class="p-1.5 hover:bg-[#333333] rounded transition-colors">
+            <svg class="w-4 h-4 text-[#999999]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 4v16m8-8H4"
+              ></path>
+            </svg>
+          </button>
+          <button class="p-1.5 hover:bg-[#333333] rounded transition-colors">
+            <svg class="w-4 h-4 text-[#999999]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="relative">
+        <svg
+          class="absolute left-3 top-2.5 w-4 h-4 text-[#999999]"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+          ></path>
+        </svg>
+        <input
+          type="text"
+          placeholder="Search items..."
+          [(ngModel)]="searchText"
+          class="w-full pl-9 pr-3 py-2 bg-[#333333] text-[#cccccc] rounded border border-[#37373d] focus:outline-none focus:border-[#007acc] placeholder-[#999999] text-sm"
+        />
+      </div>
+    </div>
+
+    <!-- Items List -->
+    <div class="flex-1 overflow-y-auto">
+      <div class="divide-y divide-[#37373d]">
+        <ng-container *ngFor="let cipher of getFilteredCiphers()">
+          <button
+            (click)="selectCipher(cipher.id)"
+            [class.bg-[#333333]]="selectedCipherId === cipher.id"
+            [class.border-l-[#007acc]]="selectedCipherId === cipher.id"
+            class="w-full px-4 py-3 text-left transition-colors border-l-2 border-l-transparent hover:bg-[#333333]"
+          >
+            <div class="flex gap-3">
+              <!-- Icon -->
+              <div class="flex-shrink-0 w-10 h-10 rounded bg-[#37373d] flex items-center justify-center text-sm">
+                <span *ngIf="cipher.icon === 'docker'">🐳</span>
+                <span *ngIf="cipher.icon === 'azure'">☁️</span>
+                <span *ngIf="cipher.icon === 'clickup'">✓</span>
+                <span *ngIf="cipher.icon === 'note'">📄</span>
+              </div>
+
+              <!-- Content -->
+              <div class="flex-1 min-w-0">
+                <p class="text-xs text-[#999999] truncate">{{ cipher.context }}</p>
+                <h3 class="text-sm font-medium text-white truncate">{{ cipher.name }}</h3>
+
+                <!-- Metadata -->
+                <div class="flex flex-wrap gap-2 mt-1">
+                  <ng-container *ngIf="cipher.type === 'login'">
+                    <span class="text-xs text-[#007acc] font-medium">USERNAME</span>
+                    <span class="text-xs text-[#cccccc] truncate">{{ cipher.username }}</span>
+                    <span class="text-xs text-[#007acc] font-medium">PASSWORD</span>
+                    <span class="text-xs text-[#cccccc]">{{ cipher.password }}</span>
+                  </ng-container>
+                  <ng-container *ngIf="cipher.type === 'note'">
+                    <span class="text-xs text-[#007acc] font-medium">NOTE</span>
+                    <span class="text-xs text-[#cccccc] truncate">{{ cipher.note }}</span>
+                  </ng-container>
+                </div>
+              </div>
+
+              <!-- Badges -->
+              <div class="flex-shrink-0 flex gap-1" *ngIf="cipher.badges">
+                <span
+                  *ngFor="let badge of cipher.badges"
+                  class="text-xs px-2 py-1 border border-[#37373d] text-[#999999] rounded"
+                >
+                  {{ badge }}
+                </span>
+              </div>
+            </div>
+          </button>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column - Detail View -->
+  <div class="hidden md:flex md:flex-1 md:flex-col bg-[#1e1e1e] overflow-hidden">
+    <ng-container *ngIf="getSelectedCipher(); else emptyState">
+      <div class="flex flex-col h-full">
+        <!-- Detail Header -->
+        <div class="px-6 py-6 border-b border-[#37373d]">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="flex-shrink-0 w-16 h-16 rounded bg-[#333333] flex items-center justify-center text-2xl">
+              <span *ngIf="getSelectedCipher()!.icon === 'docker'">🐳</span>
+              <span *ngIf="getSelectedCipher()!.icon === 'azure'">☁️</span>
+              <span *ngIf="getSelectedCipher()!.icon === 'clickup'">✓</span>
+              <span *ngIf="getSelectedCipher()!.icon === 'note'">📄</span>
+            </div>
+            <div class="flex-1">
+              <p class="text-xs text-[#999999] mb-1">{{ getSelectedCipher()!.context }}</p>
+              <h1 class="text-2xl font-bold text-white">{{ getSelectedCipher()!.name }}</h1>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detail Content -->
+        <div class="flex-1 overflow-y-auto px-6 py-6">
+          <ng-container *ngIf="getSelectedCipher()!.type === 'login'">
+            <div class="space-y-4">
+              <!-- Username -->
+              <div class="bg-[#252526] rounded p-4 border border-[#37373d]">
+                <label class="text-xs text-[#999999] uppercase tracking-wider font-semibold mb-2 block">
+                  Username
+                </label>
+                <div class="flex items-center justify-between">
+                  <span class="text-[#cccccc] break-all">{{ getSelectedCipher()!.username }}</span>
+                  <button class="p-1 hover:bg-[#333333] rounded transition-colors ml-2">
+                    <svg class="w-4 h-4 text-[#999999]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"
+                      ></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Password -->
+              <div class="bg-[#252526] rounded p-4 border border-[#37373d]">
+                <label class="text-xs text-[#999999] uppercase tracking-wider font-semibold mb-2 block">
+                  Password
+                </label>
+                <div class="flex items-center justify-between">
+                  <span class="text-[#cccccc] font-mono">{{ getSelectedCipher()!.password }}</span>
+                  <button class="p-1 hover:bg-[#333333] rounded transition-colors ml-2">
+                    <svg class="w-4 h-4 text-[#999999]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"
+                      ></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </ng-container>
+
+          <ng-container *ngIf="getSelectedCipher()!.type === 'note'">
+            <div class="bg-[#252526] rounded p-4 border border-[#37373d]">
+              <label class="text-xs text-[#999999] uppercase tracking-wider font-semibold mb-2 block">
+                Note
+              </label>
+              <p class="text-[#cccccc] whitespace-pre-wrap text-sm leading-relaxed">
+                {{ getSelectedCipher()!.note }}
+              </p>
+            </div>
+          </ng-container>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex-shrink-0 px-6 py-4 border-t border-[#37373d] flex gap-2">
+          <button
+            class="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-[#007acc] text-white rounded hover:bg-[#007acc]/90 transition-colors text-sm font-medium"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+              ></path>
+            </svg>
+            Edit
+          </button>
+          <button
+            class="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-[#333333] text-[#cccccc] rounded hover:bg-[#37373d] transition-colors text-sm font-medium"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M8.684 13.342C9.589 12.938 10 12.077 10 11.25c0-2.21-1.865-4-4.167-4S1.667 9.04 1.667 11.25s1.865 4 4.167 4c.528 0 1.031-.107 1.493-.307m0 0a6.571 6.571 0 1 0 10.165 3.139M5 19.25h14"
+              ></path>
+            </svg>
+            Share
+          </button>
+          <button
+            class="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-[#333333] text-red-400 rounded hover:bg-[#37373d] transition-colors text-sm font-medium"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
+              ></path>
+            </svg>
+            Delete
+          </button>
+        </div>
+      </div>
+    </ng-container>
+
+    <ng-template #emptyState>
+      <div class="flex-1 flex items-center justify-center">
+        <div class="text-center">
+          <div class="inline-block p-4 mb-4">
+            <svg
+              class="w-24 h-24 text-[#37373d] stroke-current"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+              ></path>
+            </svg>
+          </div>
+          <p class="text-[#999999]">No item selected.</p>
+        </div>
+      </div>
+    </ng-template>
+  </div>
+</div>
